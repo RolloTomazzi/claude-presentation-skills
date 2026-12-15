@@ -1,0 +1,16 @@
+# имя-скилла | репозиторий | путь к папке скилла в репозитории
+taste-skill | Leonxlnx/taste-skill | skills/taste-skill
+impeccable | pbakaus/impeccable | .claude/skills/impeccable
+frontend-slides | zarazhangrui/frontend-slides | plugins/frontend-slides/skills/frontend-slides
+ui-ux-pro-max | nextlevelbuilder/ui-ux-pro-max-skill | .claude/skills/ui-ux-pro-max
+animate | emilkowalski/skill | skills/animate
+emil-design-eng | emilkowalski/skill | skills/emil-design-eng
+find-animation-opportunities | emilkowalski/skill | skills/find-animation-opportunities
+animation-performance | emilkowalski/skill | skills/animation-performance
+animation-vocabulary | emilkowalski/skill | skills/animation-vocabulary
+review-animations | emilkowalski/skill | skills/review-animations
+improve-animations | emilkowalski/skill | skills/improve-animations
+canvas-design | anthropics/skills | skills/canvas-design
+algorithmic-art | anthropics/skills | skills/algorithmic-art
+pptx | anthropics/skills | skills/pptx
+grill-me | robmitt/grill-me-skill | .
